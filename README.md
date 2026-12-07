@@ -104,6 +104,16 @@ Kamera backend'i işletim sistemine göre seçilir: Windows `CAP_DSHOW`, Linux `
 
 Fare koordinatları OpenCV tarafından görüntü uzayına çevrilir. Zoom açıkken tıklama, ekrandaki karenin koordinatından kamera koordinatına geri çevrilir. Windows'ta OpenCV kaynak kodu incelenerek doğrulanmıştır; diğer platformlar test edilmemiştir.
 
+## Testler
+
+Birim testleri kamera ve model gerektirmez:
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+Kamerayla elle test için: `python uav_tracker.py` ile çalıştırıp TAB, L, Z, C, R tuşlarını sırayla deneyin; `kayitlar/` klasöründe oluşan CSV ve MP4'ü kontrol edin.
+
 ## Bilinen sınırlamalar
 
 - ByteTrack, hedef uzun süre kaybolup geri geldiğinde genellikle yeni bir ham ID verir; bu durumda kilit düşer ve sistem ilk hedefi seçer.
