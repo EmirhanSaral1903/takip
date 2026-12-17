@@ -1,3 +1,5 @@
+> **Bu depo taşındı.** Güncel kod: [hand_tracking deposu, `uav_tracker/` klasörü](https://github.com/EmirhanSaral1903/hand_tracking/tree/main/uav_tracker). Burası artık güncellenmiyor.
+
 # takip — UAV Tracker
 
 Webcam (veya video dosyası) üzerinde **YOLOv8 + ByteTrack** ile nesne tespiti ve takibi yapan, askeri HUD tarzında gerçek zamanlı bir takip arayüzü.
